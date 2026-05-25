@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f2ee;
+}
+
+header {
+  background-color: #1f1f1f;
+  color: #d4a373;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+img{
+    width:100px;
+    height:100px
+}
+
+.logo {
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.banner {
+  background: url('https://via.placeholder.com/1200x400') center/cover;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  padding-left: 50px;
+  color: #d4a373;
+}
+
+section {
+  padding: 30px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+article {
+  background: white;
+  padding: 15px;
+  width: 200px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+button {
+  background-color: #2d7d32;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+footer {
+  background: #1f1f1f;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contato {
+  display: flex;
+  gap: 20px;
+}
